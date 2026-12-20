@@ -1,12 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Opening Soon NYC: newly licensed bars and restaurants in NYC</title>
-<id>https://openingsoonnyc.com/feed.xml</id><updated>2026-12-18T00:00:00Z</updated>
+<id>https://openingsoonnyc.com/feed.xml</id><updated>2026-12-20T00:00:00Z</updated>
 <link rel="self" href="https://openingsoonnyc.com/feed.xml"/><link href="https://openingsoonnyc.com/licensed.html"/>
 <author><name>Opening Soon NYC</name></author>
 <subtitle>Newly licensed bars and restaurants in New York City, seven days behind the source. Not affiliated with the New York State Liquor Authority.</subtitle>
-<entry><title>184 N 8 LLC: Food &amp; Beverage Business, Brooklyn (Greenpoint and Williamsburg)</title>
-<id>https://openingsoonnyc.com/licensed.html#NA-0267-26-115680</id><updated>2026-12-08T00:00:00Z</updated>
-<link href="https://openingsoonnyc.com/licensed.html"/>
-<summary>Licensed 2026-12-08; application filed 2026-06-08. Source: New York State Liquor Authority data via data.ny.gov.</summary></entry>
 </feed>
